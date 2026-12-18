@@ -14,44 +14,45 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://www.motiondev.xyz'),
+  metadataBase: new URL("https://www.motiondev.xyz"),
   title: {
-    default: 'MotionDev | Professional 3D Studio',
-    template: '%s | MotionDev',
+    default: "MotionDev | Professional 3D Studio",
+    template: "%s | MotionDev",
   },
-  description: 'Professional 3D modeling, rendering, and visualization services',
-  
+  description:
+    "Professional 3D modeling, rendering, and visualization services",
+
   // Global Open Graph settings
   openGraph: {
-    type: 'website',
-    locale: 'en_US',
-    url: 'https://www.motiondev.xyz',
-    siteName: 'MotionDev',
+    type: "website",
+    locale: "en_US",
+    url: "https://www.motiondev.xyz",
+    siteName: "MotionDev",
     images: [
       {
-        url: 'https://www.motiondev.xyz/Header.png', // ABSOLUTE URL
+        url: "https://www.motiondev.xyz/Header.png", // ABSOLUTE URL
         width: 1200,
         height: 630,
-        alt: 'MotionDev - Professional 3D Studio',
+        alt: "MotionDev - Professional 3D Studio",
       },
     ],
   },
-  
+
   // Global Twitter Card settings
   twitter: {
-    card: 'summary_large_image',
-    site: '@motion_dev23733',
-    creator: '@motion_dev23733',
-    images: ['https://www.motiondev.xyz/Header.png'], // ABSOLUTE URL
+    card: "summary_large_image",
+    site: "@motion_dev23733",
+    creator: "@motion_dev23733",
+    images: ["https://www.motiondev.xyz/Header.png"], // ABSOLUTE URL
   },
-  
+
   // Icons
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: '32x32' },
-      { url: '/logo.svg', sizes: 'any', type: 'image/svg+xml' },
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/logo.svg", sizes: "any", type: "image/svg+xml" },
     ],
-    apple: '/apple-touch-icon.png',
+    apple: "/apple-touch-icon.png",
   },
 };
 
@@ -66,39 +67,40 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "name": "MotionDev",
-              "url": "https://www.motiondev.xyz",
-              "logo": "https://www.motiondev.xyz/logo.svg",
-              "image": "https://www.motiondev.xyz/Header.png",
-              "description": "Professional 3D modeling, rendering, and visualization services for studios, brands, and agencies.",
-              "email": "devmotion007@gmail.com",
-              "telephone": "+91-9518535585",
-              "sameAs": [
+              name: "MotionDev",
+              url: "https://www.motiondev.xyz",
+              logo: "https://www.motiondev.xyz/logo.svg",
+              image: "https://www.motiondev.xyz/Header.png",
+              description:
+                "Professional 3D modeling, rendering, and visualization services for studios, brands, and agencies.",
+              email: "devmotion007@gmail.com",
+              telephone: "+91-9518535585",
+              sameAs: [
                 "https://www.instagram.com/motiondev_1",
-                "https://x.com/motion_dev23733"
+                "https://x.com/motion_dev23733",
               ],
-              "contactPoint": {
+              contactPoint: {
                 "@type": "ContactPoint",
-                "contactType": "Customer Service",
-                "email": "devmotion007@gmail.com",
-                "telephone": "+91-9518535585",
-                "availableLanguage": ["English"]
+                contactType: "Customer Service",
+                email: "devmotion007@gmail.com",
+                telephone: "+91-9518535585",
+                availableLanguage: ["English"],
               },
-              "founder": {
+              founder: {
                 "@type": "Person",
-                "name": "MotionDev Team"
+                name: "MotionDev Team",
               },
-              "foundingDate": "2024",
-              "knowsAbout": [
+              foundingDate: "2024",
+              knowsAbout: [
                 "3D Modeling",
                 "3D Rendering",
                 "Product Visualization",
                 "Game Assets",
                 "Character Modeling",
                 "Environment Design",
-                "3D Animation"
-              ]
-            })
+                "3D Animation",
+              ],
+            }),
           }}
         />
 
@@ -109,19 +111,20 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              "name": "MotionDev",
-              "url": "https://www.motiondev.xyz",
-              "description": "Professional 3D modeling, rendering, and visualization services",
-              "image": "https://www.motiondev.xyz/Header.png",
-              "publisher": {
+              name: "MotionDev",
+              url: "https://www.motiondev.xyz",
+              description:
+                "Professional 3D modeling, rendering, and visualization services",
+              image: "https://www.motiondev.xyz/Header.png",
+              publisher: {
                 "@type": "Organization",
-                "name": "MotionDev",
-                "logo": {
+                name: "MotionDev",
+                logo: {
                   "@type": "ImageObject",
-                  "url": "https://www.motiondev.xyz/logo.svg"
-                }
-              }
-            })
+                  url: "https://www.motiondev.xyz/logo.svg",
+                },
+              },
+            }),
           }}
         />
       </head>
